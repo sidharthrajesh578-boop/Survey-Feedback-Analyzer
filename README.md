@@ -6,5 +6,3 @@ The program cleans each comment by removing punctuation and extra spaces and con
 Finally, it displays the cleaned data, the average rating, the longest comment by word count and the list of unique words used. It also sorts the feedbacks from highest to lowest rating using zip() and sorted().
 
 Concepts used: dictionaries, lists, sets, loops, conditionals, string methods, user-defined functions, lambda, zip() and sorted().
-
-The line about rejecting invalid inputs covers empty names and comments, so make sure you've added that fix before submitting.
